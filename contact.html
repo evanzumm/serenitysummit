@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Serenity Summit</title>
+        <meta name="author" content="Emily Van Zummeren">
+        <meta name="description" content="Come join us at Summit Serenity">
+        <!--Favicon-->
+        <link rel="icon" type="image/x-icon" href="images/xaw4.svg">
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Yesteryear&display=swap" rel="stylesheet">
+        <!--Stylesheet-->
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1><a href="index.html">Serenity Summit</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href=#amenities>Accommodations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <img src="images/swiss-valley.jpg" alt="mountains" width="1440" height="560">
+        </header>
+
+        <main>
+            <div class="contact">
+                <h2>Contact Us</h2>
+                <p>Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us! Required fields marked with a <span>*</span></p>
+                <img src="images/swiss-peak.jpg" alt="swiss peaks" width="350" height="455">
+            
+
+                <form id="contact" action="https://wp.zybooks.com/form-viewer.php" target="_blank" method="GET">
+                    <label for="fullname">Full Name <span>*</span></label>
+                    <input name="fullname" id="fullname" type="text" required>
+
+                    <label for="email">Email <span>*</span></label>
+                    <input name="email" id="email" type="email" required>
+
+                    <label for="phone">Phone number <span>*</span></label>
+                    <input name="phone" id="phone" type="tel" required>
+
+                    <fieldset>
+                        <legend>Preferred contact method <span>*</span></legend>
+                        <label for="contact1">Phone</label>
+                        <input type="radio" name="contact" id="contact1">
+                        <label for="contact2">Email</label>
+                        <input type="radio" name="contact" id="contact2">
+                    </fieldset>
+
+                    <label for="comments">Comments</label>
+                    <textarea name="comments" id="comments"></textarea>
+
+                    <input type="submit" id="submit">
+                </form>
+            </div>
+        </main>
+    
+        <footer>
+                <p>Copyright &copy;2025 Serenity Summit</p>
+                <p>This site is for educational purposes only</p> 
+        </footer>
+        
+    </body>
+</html>
